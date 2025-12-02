@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(94, 12, 6);
+    color: white !important;
+}
+
+.container {
+    background-color: #910505;
+}
+
+.card {
+    background-color: #1d0a089d;
+}
+
+.card,
+.card-body,
+.accordion-body,
+.accordion-button,
+.navbar,
+.carousel-item {
+    background-color: #1d0a089d !important;
+    color: white !important;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #1d0a089d !important;
+    color: white !important;
+}
+
+a {
+    color: white !important;
+}
+
+.accordion-button::after {
+    filter: invert(1);
+}
